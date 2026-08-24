@@ -1,0 +1,61 @@
+name: 🙋 Contributor interest
+description: Tell us who you are and how you'd like to help build ELION.
+title: "[Contributor] <your name or handle>"
+labels: ["contributor-interest", "needs triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Welcome to ELION! We're glad you want to take part. Everyone is welcome —
+        you don't need to be an expert to start. Tell us a little about yourself.
+  - type: input
+    id: name
+    attributes:
+      label: Name or handle
+      description: What should we call you?
+    validations:
+      required: true
+  - type: textarea
+    id: interests
+    attributes:
+      label: What draws you to ELION?
+      description: What about the mission or projects resonates with you?
+    validations:
+      required: true
+  - type: textarea
+    id: skills
+    attributes:
+      label: Skills, interests, and areas
+      description: |
+        What can you help with? (e.g. aerospace, software, robotics, AI, research,
+        design, writing, documentation, translation, community, testing…) It's fine
+        to be a beginner and eager to learn.
+    validations:
+      required: true
+  - type: dropdown
+    id: availability
+    attributes:
+      label: Roughly how much time can you give?
+      options:
+        - A few hours occasionally
+        - A few hours per week
+        - Several hours per week
+        - Not sure yet
+    validations:
+      required: false
+  - type: input
+    id: links
+    attributes:
+      label: Links (optional)
+      description: Portfolio, GitHub, papers, or anything you'd like to share.
+    validations:
+      required: false
+  - type: checkboxes
+    id: agreements
+    attributes:
+      label: Before you submit
+      options:
+        - label: I have read and agree to the [Code of Conduct](https://github.com/ELION-Global/.github/blob/main/CODE_OF_CONDUCT.md).
+          required: true
+        - label: I understand ELION builds technology for peaceful, humanitarian purposes.
+          required: true

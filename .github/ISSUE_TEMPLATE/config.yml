@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 💬 Community & Discussions
+    url: https://github.com/ELION-Global/orgs/community/discussions
+    about: Introduce yourself, ask questions, or discuss ideas before opening an issue.
+  - name: 🔒 Report a security vulnerability
+    url: https://github.com/ELION-Global/.github/blob/main/SECURITY.md
+    about: Please report security issues privately — do not open a public issue.
+  - name: 📖 Code of Conduct
+    url: https://github.com/ELION-Global/.github/blob/main/CODE_OF_CONDUCT.md
+    about: The standards we hold ourselves to in every ELION space.

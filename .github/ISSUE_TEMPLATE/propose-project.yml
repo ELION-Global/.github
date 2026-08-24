@@ -1,0 +1,59 @@
+name: 💡 Propose a project or idea
+description: Suggest a new project, research direction, or significant idea for ELION.
+title: "[Proposal] <short title>"
+labels: ["proposal", "needs triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for proposing something new. Good ideas can come from anyone.
+        Please describe it clearly and honestly — including what is known and what
+        is still uncertain.
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      description: In a few sentences, what are you proposing?
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem does it address?
+      description: Who does this help, and why does it matter?
+    validations:
+      required: true
+  - type: textarea
+    id: peaceful-purpose
+    attributes:
+      label: Peaceful and humanitarian purpose
+      description: |
+        How does this serve peaceful, humanitarian, or scientific ends? ELION does
+        not build weapons or systems intended primarily to harm.
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Rough scope and first steps
+      description: |
+        What might a first small step look like? What skills or resources would it
+        need? It's fine if this is early and uncertain.
+    validations:
+      required: false
+  - type: textarea
+    id: prior-art
+    attributes:
+      label: Prior art and references (optional)
+      description: Relevant research, existing work, or sources.
+    validations:
+      required: false
+  - type: checkboxes
+    id: agreements
+    attributes:
+      label: Before you submit
+      options:
+        - label: I have read the [Code of Conduct](https://github.com/ELION-Global/.github/blob/main/CODE_OF_CONDUCT.md) and [Contributing guide](https://github.com/ELION-Global/.github/blob/main/CONTRIBUTING.md).
+          required: true
+        - label: This proposal is consistent with ELION's peaceful, humanitarian purpose.
+          required: true
