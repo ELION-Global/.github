@@ -32,10 +32,10 @@ our work is meant to serve.
 
 ## What we are building
 
-- **SKYBRIDGE** — a long-term research and engineering program exploring future
+- **[SKYBRIDGE](https://github.com/ELION-Global/skybridge)** — a long-term research and engineering program exploring future
   reusable orbital transportation infrastructure and related space transportation
   concepts.
-- **LOVE** *(Long-Range Orbital Vehicle for Everyone)* — a peaceful, humanitarian
+- **[LOVE](https://github.com/ELION-Global/love)** *(Long-Range Orbital Vehicle for Everyone)* — a peaceful, humanitarian
   space transportation concept.
 - **More to come** — satellite systems, space robotics, AI and autonomous
   systems, and humanitarian technologies, opened as they take shape.
