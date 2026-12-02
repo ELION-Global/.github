@@ -15,6 +15,10 @@ A global organization bringing people together to research, design, and build
 peaceful technologies that improve human life — from orbital infrastructure to
 humanitarian systems.
 
+[**Visit the site**](https://elion-global.github.io/elion-web) &nbsp;·&nbsp;
+[**Good first issues**](https://github.com/ELION-Global/elion-web/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) &nbsp;·&nbsp;
+[**Discussions**](https://github.com/ELION-Global/elion-web/discussions)
+
 </div>
 
 ---
@@ -46,7 +50,7 @@ honestly: what is a concept, what is a study, and what is real.
 ## How to get involved
 
 1. **Explore.** Read the projects and the discussions to understand where we are.
-2. **Introduce yourself** in [Discussions](https://github.com/ELION-Global) →
+2. **Introduce yourself** in [Discussions](https://github.com/ELION-Global/elion-web/discussions) →
    *Introductions*.
 3. **Find a starting point.** Look for issues labeled **good first issue** and
    **help wanted**.
