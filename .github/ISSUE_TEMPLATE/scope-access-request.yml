@@ -6,7 +6,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        **This request goes to a person, Jissal Gigi, who operates SCOPE, and it may be declined.**
+        **This request goes to a person and may be declined.**
 
         - You do **not** need this to use SCOPE. Anyone can use it under its public plans and daily
           limits at https://app.scopesatellite.com.
@@ -16,8 +16,8 @@ body:
           number of merged pull requests does, and ELION has no means to grant it. Submitting this form
           only creates a record for a person to read.
         - **This issue is public.** Anyone can read what you write here, including an email address.
-          If you prefer, write `send privately` in the email field and email the address from that
-          account to jissalgigi@gmail.com, quoting this issue's number.
+          If you prefer, write `send privately` in the email field and send the address from that
+          account through https://scopesatellite.com/contact.html, quoting this issue's number.
         - **Your GitHub identity will be linked.** If access is granted, the SCOPE account is set up on
           the email you give, and your GitHub username stays recorded on this request. Submitting this
           form therefore links your GitHub identity to that SCOPE account. If you do not want that link,
@@ -54,7 +54,7 @@ body:
     attributes:
       label: Before you submit
       options:
-        - label: I understand this request is read by a person (Jissal Gigi), may be declined, and that any access is set individually and is never unlimited or automatic.
+        - label: I understand this request is read by a person, may be declined, and that any access is set individually and is never unlimited or automatic.
           required: true
         - label: I understand that contributing to ELION does not grant SCOPE access.
           required: true
