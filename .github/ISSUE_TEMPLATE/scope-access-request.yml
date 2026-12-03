@@ -1,0 +1,64 @@
+name: 🛰️ SCOPE access request (reviewed by a person)
+description: Ask for individually granted SCOPE access. Not needed for normal use of SCOPE.
+title: "SCOPE access request: <your name>"
+labels: ["scope-access-request"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This request goes to a person, Jissal Gigi, who operates SCOPE, and it may be declined.**
+
+        - You do **not** need this to use SCOPE. Anyone can use it under its public plans and daily
+          limits at https://app.scopesatellite.com.
+        - Any additional access is decided individually, for each person, with an amount set per
+          person. It is **never unlimited and never automatic**.
+        - Contributing to ELION does **not** grant SCOPE access. No role, label, contributor status or
+          number of merged pull requests does, and ELION has no means to grant it. Submitting this form
+          only creates a record for a person to read.
+        - **This issue is public.** Anyone can read what you write here, including an email address.
+          If you prefer, write `send privately` in the email field and email the address from that
+          account to jissalgigi@gmail.com, quoting this issue's number.
+        - **Your GitHub identity will be linked.** If access is granted, the SCOPE account is set up on
+          the email you give, and your GitHub username stays recorded on this request. Submitting this
+          form therefore links your GitHub identity to that SCOPE account. If you do not want that link,
+          do not use this form; contact SCOPE directly through https://scopesatellite.com/contact.html.
+  - type: input
+    id: name
+    attributes:
+      label: Your name
+    validations:
+      required: true
+  - type: textarea
+    id: who
+    attributes:
+      label: Who you are
+      description: Your role and affiliation, if any (for example student, researcher, journalist, NGO). Links to your work are welcome.
+    validations:
+      required: true
+  - type: textarea
+    id: use
+    attributes:
+      label: What you would use SCOPE for
+      description: The places or kind of places, what change you need to measure, and roughly how often. Say if it is for an ELION mission.
+    validations:
+      required: true
+  - type: input
+    id: email
+    attributes:
+      label: Email for SCOPE access (public)
+      description: This is visible to everyone. Write `send privately` instead to send it by email as described above.
+    validations:
+      required: true
+  - type: checkboxes
+    id: understood
+    attributes:
+      label: Before you submit
+      options:
+        - label: I understand this request is read by a person (Jissal Gigi), may be declined, and that any access is set individually and is never unlimited or automatic.
+          required: true
+        - label: I understand that contributing to ELION does not grant SCOPE access.
+          required: true
+        - label: I understand this issue is public and that, if access is granted, my GitHub username stays linked to my SCOPE account through this request.
+          required: true
+        - label: I will follow SCOPE's terms, including not using it to monitor, track or harass individuals.
+          required: true
