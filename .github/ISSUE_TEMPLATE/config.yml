@@ -1,7 +1,7 @@
 blank_issues_enabled: false
 contact_links:
   - name: 💬 Community & Discussions
-    url: https://github.com/ELION-Global/orgs/community/discussions
+    url: https://github.com/ELION-Global/elion-web/discussions
     about: Introduce yourself, ask questions, or discuss ideas before opening an issue.
   - name: 🔒 Report a security vulnerability
     url: https://github.com/ELION-Global/.github/blob/main/SECURITY.md

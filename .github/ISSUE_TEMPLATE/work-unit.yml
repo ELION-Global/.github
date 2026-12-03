@@ -1,0 +1,74 @@
+name: 🧩 Work unit (maintainers)
+description: A precisely defined, verifiable piece of engineering work. Shown on the ELION website's Work page.
+title: "<Area>: <what will exist when this is done>"
+labels: ["needs triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Work units are published on the ELION website exactly as written here, so keep every
+        field plain and precise. Only work units opened by maintainers appear on the site.
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      description: Why this matters, in two or three sentences.
+    validations:
+      required: true
+  - type: textarea
+    id: deliverable
+    attributes:
+      label: Deliverable
+      description: What will exist when this is done. One item per line, starting with "- ".
+    validations:
+      required: true
+  - type: textarea
+    id: reference-values
+    attributes:
+      label: Reference values
+      description: |
+        Expected results the work must reproduce, as a table with columns: Case | Expected.
+        State where each value comes from.
+    validations:
+      required: false
+  - type: textarea
+    id: verification
+    attributes:
+      label: How it is verified
+      description: The objective check that proves the work is correct. One item per line, starting with "- ".
+    validations:
+      required: true
+  - type: input
+    id: skills
+    attributes:
+      label: Skills
+      description: Comma-separated, e.g. "JavaScript, orbital mechanics".
+    validations:
+      required: true
+  - type: dropdown
+    id: difficulty
+    attributes:
+      label: Difficulty
+      options:
+        - Starter
+        - Intermediate
+        - Advanced
+    validations:
+      required: true
+  - type: dropdown
+    id: effort
+    attributes:
+      label: Estimated effort
+      options:
+        - A few hours
+        - A few days
+        - A week or more
+    validations:
+      required: true
+  - type: input
+    id: requirement
+    attributes:
+      label: Requirement ID
+      description: Optional stable ID, e.g. SKY-TK-001.
+    validations:
+      required: false
