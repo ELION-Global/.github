@@ -8,6 +8,10 @@ body:
       value: |
         Welcome to ELION! We're glad you want to take part. Everyone is welcome —
         you don't need to be an expert to start. Tell us a little about yourself.
+
+        **This form is public.** Please don't include a phone number, address or private
+        email here. Someone from the crew will reply to you personally on this issue, and
+        you can agree together on how to talk further.
   - type: input
     id: name
     attributes:
@@ -32,6 +36,40 @@ body:
         to be a beginner and eager to learn.
     validations:
       required: true
+  - type: dropdown
+    id: station
+    attributes:
+      label: Which station would you like to join?
+      description: Stations are ELION's teams. See them at https://elion-global.github.io/elion-web/work
+      options:
+        - "Flight Dynamics (FDO): orbital correctness, verification"
+        - "Ground Segment (GND): website, Mission Console, Live Sky"
+        - "Mission Communications (COM): stories, translations, outreach"
+        - "Mission Design (DSN): interfaces, diagrams, visuals"
+        - "Mission Operations (OPS): onboarding, community care"
+        - "Spacecraft Systems (SYS): reference mission model"
+        - "Not sure yet"
+    validations:
+      required: false
+  - type: dropdown
+    id: seat
+    attributes:
+      label: Founding crew seat (optional)
+      description: If you'd like one of the ten founding seats, choose it here.
+      options:
+        - "None for now"
+        - "Seat 01 (FDO): Astrodynamics engineer: conformance"
+        - "Seat 02 (FDO): Test and CI engineer"
+        - "Seat 03 (FDO): Numerical methods engineer"
+        - "Seat 04 (GND): 3D and web engineer: Live Sky"
+        - "Seat 05 (GND): Browser SGP4 engineer"
+        - "Seat 06 (GND): Ground station integration engineer"
+        - "Seat 07 (COM): Technical writer and storyteller"
+        - "Seat 08 (COM): Languages lead"
+        - "Seat 09 (DSN): Visual and interface designer"
+        - "Seat 10 (OPS): Crew steward"
+    validations:
+      required: false
   - type: dropdown
     id: availability
     attributes:
